@@ -36,7 +36,31 @@ drwxr-xr-x. 3 loserver nobody    18 Jun  7 16:03 lgsm
 -rwxr-xr-x. 1 loserver nobody 19132 Jun  7 16:03 loserver
 ```
 
+Run the `loserver` install script from the current directory.
 
+`./loserver install`
+
+A whole bunch of text, including some fancy ascii art, will scroll by. Once you see this:
+
+```
+Server Directory
+=================================
+/home/loserver
+Continue? [Y/n] Y
+```
+
+Hit enter to continue
+
+You may notice some failed dependencies along the way, like this:
+
+```
+Warning! Missing dependencies: nmap-ncat
+Warning! loserver does not have sudo access. Manually install dependencies.
+sudo dnf install nmap-ncat
+```
+
+GSM will try to use sudo to install anything missing, so a natural tendency is to give `loserver` sudo privileges.
+**It's not recommended that you do this**.  Since GSM is a service, it should run at the lowest privilege possible.  Please install any missing dependencies by hand.
 
 
 
