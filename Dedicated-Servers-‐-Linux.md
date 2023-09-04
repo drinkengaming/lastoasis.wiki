@@ -142,7 +142,7 @@ There are several files included by default
 
 `_default.cfg` - The server default settings. There shouldn't be a need to edit this.
 
-`loserver.cfg` - The first (and maybe only) server instance.  This can be any name (except for 'common' or 'default')
+`loserver.cfg` - The first server instance.  This can be any name as long as it matches the startup script name.
 
 `secrets-common.cfg` - Any secrets applied across all configurations. This is where the provider keys from the MyRealms will go if you have multiple  instances.
 
