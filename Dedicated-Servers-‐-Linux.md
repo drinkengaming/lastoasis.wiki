@@ -29,7 +29,7 @@ sudo useradd -g nobody loserver
 
 Ubuntu/Debian
 ```
-sudo useradd -g nogroup loserver
+sudo useradd -g nogroup -m -d /home/loserver loserver
 ```
 
 Set the account password
