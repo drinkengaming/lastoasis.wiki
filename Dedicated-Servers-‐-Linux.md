@@ -138,8 +138,12 @@ The individual server configuration is done in `/home/loserver/lgsm/config-lgsm/
 There are several files included by default
 
 `common.cfg` - Common settings that will get applied to all instances.  Save for things like stats, logging, alerts, etc.
+
 `_default.cfg` - The server default settings. There shouldn't be a need to edit this.
+
 `loserver.cfg` - The first (and maybe only) server instance.  This can be any name (except for 'common' or 'default')
+
 `secrets-common.cfg` - Any secrets applied across all configurations.
+
 `secrets-loserver.cfg` - Any secrets applied to the first instance.
 
