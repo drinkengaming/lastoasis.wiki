@@ -22,7 +22,15 @@ sudo dpkg --add-architecture i386; sudo apt update -y; sudo apt install -y curl 
 
 Add an account to run the server
 
-`sudo useradd -g nobody loserver`
+CentOS
+```
+sudo useradd -g nobody loserver
+```
+
+Ubuntu/Debian
+```
+sudo useradd -g nogroup loserver
+```
 
 Set the account password
 
