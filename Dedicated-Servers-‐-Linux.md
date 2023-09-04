@@ -144,7 +144,7 @@ There are several files included by default
 
 `loserver.cfg` - The first (and maybe only) server instance.  This can be any name (except for 'common' or 'default')
 
-`secrets-common.cfg` - Any secrets applied across all configurations.
+`secrets-common.cfg` - Any secrets applied across all configurations. This is where the provider keys from the MyRealms will go if you have multiple  instances.
 
-`secrets-loserver.cfg` - Any secrets applied to the first instance.
+`secrets-loserver.cfg` - Any secrets applied to the first instance. This is where the provider keys from the MyRealms will go if you have a single instance.
 ***
