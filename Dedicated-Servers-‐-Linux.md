@@ -111,7 +111,21 @@ To start server type:
 fetching GitHub core_exit.sh...OK
 ```
 
+Create a symbolic link of the actual server binary so LinuxGSM can find the name it's looking for
 
+`ln -s /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer-Linux-Shipping`
+
+This should be the contents of the server binary directory
+
+```
+drwxr-xr-x. 2 loserver nobody       126 Jun  7 16:32 .
+drwxr-xr-x. 3 loserver nobody        19 Jun  7 16:11 ..
+-rwxr-xr-x. 1 loserver nobody 159799664 Jun  7 16:10 MistServer
+-rwxr-xr-x. 1 loserver nobody 545527240 Jun  7 16:10 MistServer.debug
+lrwxrwxrwx. 1 loserver nobody        57 Jun  7 16:32 MistServer-Linux-Shipping -> /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer
+-rwxr-xr-x. 1 loserver nobody  97374137 Jun  7 16:10 MistServer.sym
+-rw-r--r--. 1 loserver nobody         7 Jun  7 16:17 steam_appid.txt
+```
 
 
 
