@@ -62,6 +62,60 @@ sudo dnf install nmap-ncat
 GSM will try to use sudo to install anything missing, so a natural tendency is to give `loserver` sudo privileges.
 **It's not recommended that you do this**.  Since GSM is a service, it should run at the lowest privilege possible.  Please install any missing dependencies by hand.
 
+Eventually it'll download SteamCMD, which you'll need to interact with the Steam content server.
+
+```
+Connecting anonymously to Steam Public...OK
+Waiting for client config...OK
+Waiting for user info...OK
+ Update state (0x3) reconfiguring, progress: 0.00 (0 / 0)
+ Update state (0x61) downloading, progress: 0.00 (0 / 4154364040)
+ Update state (0x61) downloading, progress: 1.08 (44969376 / 4154364040)
+...etc
+ Update state (0x81) verifying update, progress: 65.63 (2726600670 / 4154364040)
+ Update state (0x81) verifying update, progress: 78.40 (3257114119 / 4154364040)
+ Update state (0x81) verifying update, progress: 91.49 (3800655788 / 4154364040)
+Success! App '920720' fully installed.
+Complete! Installing loserver: SteamCMD
+
+=================================
+Was the install successful? [Y/n] Y
+```
+Answer 'Y' to continue.
+
+Later it'll ask about anonymous stats:
+
+```
+LinuxGSM Stats
+=================================
+Assist LinuxGSM development by sending anonymous stats to developers.
+More info: https://docs.linuxgsm.com/configuration/linuxgsm-stats
+The following info will be sent:
+* game server
+* distro
+* game server resource usage
+* server hardware info
+Allow anonymous usage statistics? [Y/n]
+```
+Up to you, but I said `N`o
+
+Eventually it'll finish with a happy ending.
+
+```
+=================================
+Install Complete!
+
+To start server type:
+./loserver start
+
+fetching GitHub core_exit.sh...OK
+```
+
+
+
+
+
+
 
 
 
