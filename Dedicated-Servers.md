@@ -20,7 +20,8 @@ Navigate to *Hosting --> Providers*
 
 At this point, there should be a box for a **Customer Key** and one for a **Provider Key**
 
-The Customer Key should already generated.  (This might be referred to as the *"Game Server Registration Key"*)
+The Customer Key should already generated.
+(This might be referred to as the *"Game Server Registration Key"*)
 
 ![image](https://github.com/drinkengaming/lastoasis/assets/112834201/992fba13-ff45-4f75-8132-ff87f9c538c1)
 
