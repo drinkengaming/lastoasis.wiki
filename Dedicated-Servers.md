@@ -33,3 +33,6 @@ Click the blue **Add Key** button to create a key.  You should see something lik
 ![image](https://github.com/drinkengaming/lastoasis/assets/112834201/11611915-a2d5-4d96-9c91-ae38c9fddde6)![image](https://github.com/drinkengaming/lastoasis/assets/112834201/c9275053-f81a-4c09-b103-c53c183dbb68)
 
 Give the key a name (which needs to be under 20 characters), and optionally a description.  Click Add when you're finished here.
+
+![image](https://github.com/drinkengaming/lastoasis/assets/112834201/18f0871f-0c8f-48c9-bb20-0ac2296e67df)
+
