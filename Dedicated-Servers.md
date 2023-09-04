@@ -9,5 +9,5 @@ This should apply to both current (Season 5) and "Classic" (Season 4) Servers.
 ### General
 - A purchased copy of Last Oasis from Steam
 - Administrator or root access to a Windows or Linux server.
-- A Realm account created on [MyRealm](https://myrealm.lastoasis.gg/) or [Classic MyRealm](https://classic-myrealm.lastoasis.gg/)
+- A Realm account created on [MyRealm](https://myrealm.lastoasis.gg/) and/or [Classic MyRealm](https://classic-myrealm.lastoasis.gg/)
 
