@@ -17,3 +17,6 @@ Login to either [MyRealm](https://myrealm.lastoasis.gg/) or [Classic MyRealm](ht
 Navigate to *Hosting --> Providers*
 
 ![image](https://github.com/drinkengaming/lastoasis/assets/112834201/73cd6393-0ee5-4bca-9a0d-b6ea7b586a2c)
+
+At this point, there should be a box for a **Customer Key** and one for a **Provider Key**
+The Customer Key should already generated.
