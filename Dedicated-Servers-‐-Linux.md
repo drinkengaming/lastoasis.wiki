@@ -131,6 +131,6 @@ lrwxrwxrwx. 1 loserver nobody        57 Jun  7 16:32 MistServer-Linux-Shipping -
 -rw-r--r--. 1 loserver nobody         7 Jun  7 16:17 steam_appid.txt
 ```
 
-### Configuring the LastOasis Server
+### Configuring LastOasis Server
 
 
