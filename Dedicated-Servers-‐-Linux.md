@@ -12,6 +12,15 @@ Install required packages for LinuxGSM
 
 `yum install -y curl wget tar bzip2 gzip unzip python3 binutils bc jq tmux glibc.i686 libstdc++ libstdc++.i686`
 
+Add an account to run the server
+
+`useradd -g nobody loserver`
+
+Set the account password
+
+`passwd loserver`
+
+
 
 
 
