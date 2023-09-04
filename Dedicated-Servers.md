@@ -36,3 +36,4 @@ Give the key a name (which needs to be under 20 characters), and optionally a de
 
 ![image](https://github.com/drinkengaming/lastoasis/assets/112834201/18f0871f-0c8f-48c9-bb20-0ac2296e67df)
 
+Take both these key strings and save them for later.
