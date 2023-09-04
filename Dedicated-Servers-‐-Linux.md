@@ -113,7 +113,9 @@ fetching GitHub core_exit.sh...OK
 
 Create a symbolic link of the actual server binary so LinuxGSM can find the name it's looking for
 
-`ln -s /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer-Linux-Shipping`
+```
+ln -s /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer /home/loserver/serverfiles/Mist/Binaries/Linux/MistServer-Linux-Shipping
+```
 
 This should be the contents of the server binary directory
 
