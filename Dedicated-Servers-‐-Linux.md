@@ -24,6 +24,8 @@ Become the `loserver` account
 
 `sudo su - loserver`
 
+### Installing LinuxGSM
+
 Download LinuxGSM  (As the `loserver` user
 
 `wget -O linuxgsm.sh https://linuxgsm.sh && chmod +x linuxgsm.sh && bash linuxgsm.sh loserver`
@@ -35,7 +37,7 @@ drwxr-xr-x. 3 loserver nobody    18 Jun  7 16:03 lgsm
 -rwxr-xr-x. 1 loserver nobody 19130 Jun  7 16:03 linuxgsm.sh
 -rwxr-xr-x. 1 loserver nobody 19132 Jun  7 16:03 loserver
 ```
-
+### Installing LastOasis Server and SteamCMD
 Run the `loserver` install script from the current directory.
 
 `./loserver install`
@@ -129,12 +131,3 @@ lrwxrwxrwx. 1 loserver nobody        57 Jun  7 16:32 MistServer-Linux-Shipping -
 -rw-r--r--. 1 loserver nobody         7 Jun  7 16:17 steam_appid.txt
 ```
 
-
-
-
-
-
-
-### Installing GSM
-### Installing Steam
-### Installing LastOasis (Mist)
