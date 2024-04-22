@@ -1,4 +1,4 @@
-## This page describes how to set up a single-tile dedicated server on Linux
+## This page describes how to set up a single-tile dedicated server on Linux using LinuxGSM
 
 ### System Preparation
 
